@@ -3,3 +3,4 @@
   - [Steps](Steps)
   - [Sleep](Sleep)
   - [Calories](Calorie)
+  - [Distance](Distance)
