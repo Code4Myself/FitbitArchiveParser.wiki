@@ -5,7 +5,7 @@
 - File format: `JSON`
 
 ## Data Specification(Presumption)
-- example  
+
 ```
 [{
   "dateTime" : "02/07/19 15:00:36",
@@ -22,8 +22,7 @@
 }]
 ```
 
-- attributes
-  - **dateTime** : time stamp. format (MM/dd/YY HH:mm:ss)
-  - **value** : object with BPM value
-    - **bpm** : heart rate value in BPM
-    - **confidence** : confidentiality of heart beat value
+- **dateTime** : time stamp. format (MM/dd/YY HH:mm:ss)
+- **value** : object with BPM value
+  - **bpm** : heart rate value in BPM
+  - **confidence** : confidentiality of heart beat value
