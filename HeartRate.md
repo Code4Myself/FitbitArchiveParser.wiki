@@ -20,7 +20,7 @@
 }]
 ```
 
-- **dateTime** : time stamp. format (MM/dd/YY HH:mm:ss)
-- **value** : object with BPM value
-  - **bpm** : heart rate value in BPM
-  - **confidence** : confidence level of heart beat value ?? 
+- **dateTime** (string) : time stamp. format (MM/dd/YY HH:mm:ss)
+- **value** (object) : object with BPM value
+  - **bpm** (int) : heart rate value in BPM
+  - **confidence** (int) : confidence level of heart beat value ?? 
