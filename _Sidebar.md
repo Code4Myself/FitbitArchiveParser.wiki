@@ -1,4 +1,4 @@
 - Data Items
   - [Heart Rate](HeartRate)
-  - Steps
+  - [Steps](Steps)
   - Sleep
