@@ -48,24 +48,24 @@
 }]
 ```
 
-- **logId** : Unique ID for log data
-- **dateOfSleep** : date of Sleep data. format (yyyy-MM-dd)
-- **startTime** : start time of sleep. format (yyyy-MM-dd'T'HH:mm:ss.SSS)
-- **endTime** : end time of sleep. format (yyyy-MM-dd'T'HH:mm:ss.SSS)
-- **duration** : time duration(msec) of approximate sleep time (same as `timeInBed` ?)
-- **minutesToFallAsleep** : time duration(min) to fall asleep
-- **minutesAsleep** : time duration(min) of asleep
-- **minutesAwake** : time duration(min) of awake
-- **minutesAfterWakeup** : time duration(min) of waking up
-- **timeInBed** : time duration(min) in bed
-- **efficiency** : ???
-- **type** : ??? (classic/...)
-- **infoCode** : ???
-- **levels** : detailed data of sleep
-  - **summary** : sleep summary of each level(restless/awake/asleep)
-    - **count** : the number of indicated sleep level
-    - **minutes** : time duration of indicated sleep level
-  - **data** : detailed data of sleeps
-    - **dateTime** : start time(?) of indicated sleep level
-    - **level** : level of sleep (restless/awake/asleep) 
-    - **seconds** : time duration(sec) of indicated sleep level
+- **logId** (int) : Unique ID for log data
+- **dateOfSleep** (string) : date of Sleep data. format (yyyy-MM-dd)
+- **startTime** (string) : start time of sleep. format (yyyy-MM-dd'T'HH:mm:ss.SSS)
+- **endTime** (string) : end time of sleep. format (yyyy-MM-dd'T'HH:mm:ss.SSS)
+- **duration** (int) : time duration(msec) of approximate sleep time (same as `timeInBed` ?)
+- **minutesToFallAsleep** (int) : time duration(min) to fall asleep
+- **minutesAsleep** (int) : time duration(min) of asleep
+- **minutesAwake** (int) : time duration(min) of awake
+- **minutesAfterWakeup** (int) : time duration(min) of waking up
+- **timeInBed** (int) : time duration(min) in bed
+- **efficiency** (int) : ???
+- **type** (string) : ??? (classic/...)
+- **infoCode** (int) : ???
+- **levels** (object) : detailed data of sleep
+  - **summary** (object) : sleep summary of each level(restless/awake/asleep)
+    - **count** (int) : the number of indicated sleep level
+    - **minutes** (int) : time duration of indicated sleep level
+  - **data** (array) : detailed data of sleeps
+    - **dateTime** (string) : start time(?) of indicated sleep level
+    - **level** (string) : level of sleep (restless/awake/asleep) 
+    - **seconds** (int) : time duration(sec) of indicated sleep level
