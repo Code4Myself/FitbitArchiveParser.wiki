@@ -1,5 +1,3 @@
-# Heart Rate data
-
 ## Summary 
 - File name starts with `heart_rate-****.json`
 - File format: `JSON`
