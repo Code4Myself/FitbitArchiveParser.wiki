@@ -15,5 +15,5 @@
 }]
 ```
 
-- **dateTime** : time stamp. format (MM/dd/YY HH:mm:ss)
-- **value** : step count value
+- **dateTime** (string) : time stamp. format (MM/dd/YY HH:mm:ss)
+- **value** (int) : step count value
