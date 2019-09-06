@@ -2,3 +2,4 @@
   - [Heart Rate](HeartRate)
   - [Steps](Steps)
   - [Sleep](Sleep)
+  - [Calories](Calorie)
