@@ -16,4 +16,4 @@
 ```
 
 - **dateTime** (string) : time stamp. format (MM/dd/YY HH:mm:ss)
-- **value** (string) : calorie consumption value(kcal)?
+- **value** (double) : calorie consumption value(kcal)?
