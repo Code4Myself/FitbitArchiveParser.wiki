@@ -70,7 +70,7 @@
 - **activityTypeId** (int) : activity type ID(definition is unknown)
 - **activityLevel** (object-array) : 
   - **minutes** (int) : activity time duration
-  - **name* (string) : activity level name (very/fairly/lightly/sedentary/...)
+  - **name** (string) : activity level name (very/fairly/lightly/sedentary/...)
 - **averageHeartRate** (int) : average heart rate(bpm)
 - **calories** (int) : calorie consumption in this exercise(kcal?)
 - **duration** (int) : exercise time duration(msec)
