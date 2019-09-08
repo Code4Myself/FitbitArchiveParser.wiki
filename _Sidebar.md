@@ -9,3 +9,6 @@
   - [Exercise](Exercise)
   - [Height](Height)
   - [Lightly Active Minute](LightlyActiveMinute)
+  - [Moderately Active Minute](ModeratelyActiveMinute)
+  - [Very Active Minute](VeryActiveMinute)
+
