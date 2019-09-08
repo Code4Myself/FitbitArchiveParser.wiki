@@ -14,3 +14,4 @@
   - [Sedentary Minute](SedentaryMinute)
   - [Resting Heart Rate](RestingHeartRate)
   - [Demographic Vo2 Max](DemographicVo2Max)
+  - [Time In Heart Rate Zone](TimeInHeartRateZone)
