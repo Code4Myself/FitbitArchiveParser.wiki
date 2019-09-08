@@ -11,4 +11,5 @@
   - [Lightly Active Minute](LightlyActiveMinute)
   - [Moderately Active Minute](ModeratelyActiveMinute)
   - [Very Active Minute](VeryActiveMinute)
+  - [Sedentary Minute](SedentaryMinute)
   - [Resting Heart Rate](RestingHeartRate)
