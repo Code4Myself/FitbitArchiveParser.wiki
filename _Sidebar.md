@@ -11,4 +11,4 @@
   - [Lightly Active Minute](LightlyActiveMinute)
   - [Moderately Active Minute](ModeratelyActiveMinute)
   - [Very Active Minute](VeryActiveMinute)
-
+  - [Resting Heart Rate](RestingHeartRate)
