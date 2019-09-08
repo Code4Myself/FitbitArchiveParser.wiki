@@ -5,3 +5,4 @@
   - [Calories](Calorie)
   - [Distance](Distance)
   - [Weight](Weight)
+  - [Altitude](Altitude)
