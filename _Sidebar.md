@@ -13,3 +13,4 @@
   - [Very Active Minute](VeryActiveMinute)
   - [Sedentary Minute](SedentaryMinute)
   - [Resting Heart Rate](RestingHeartRate)
+  - [Demographic Vo2 Max](DemographicVo2Max)
