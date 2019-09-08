@@ -6,3 +6,4 @@
   - [Distance](Distance)
   - [Weight](Weight)
   - [Altitude](Altitude)
+  - [Exercise](Exercise)
