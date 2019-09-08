@@ -8,4 +8,4 @@
   - [Altitude](Altitude)
   - [Exercise](Exercise)
   - [Height](Height)
-
+  - [Lightly Active Minute](LightlyActiveMinute]
