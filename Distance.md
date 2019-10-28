@@ -16,4 +16,4 @@
 ```
 
 - **dateTime** (string) : time stamp. format (MM/dd/YY HH:mm:ss)
-- **value** (int) : movement distance value(kcal)?
+- **value** (int) : movement distance value(meter)?
