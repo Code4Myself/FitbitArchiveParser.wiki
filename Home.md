@@ -1,6 +1,9 @@
 # FitbitArchiveParser
  information about the archived Fitbit data (JSON) 
 
+# How to download your data from fitbit
+- https://speakerdeck.com/knsg/get-your-data-from-fitbit-at-code-for-myself
+
 ## Data Items
 - Data Items
   - [Heart Rate](HeartRate)
